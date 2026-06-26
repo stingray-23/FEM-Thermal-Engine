@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/2D_FEM_HeatSolver.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\2D_FEM_HeatSolver.dir\\src\\FEMSolver.cpp.obj -c \"C:\\Users\\shash\\faaltu\\VS code DSA\\2D_FEM_HeatSolver\\src\\FEMSolver.cpp\"",
+  "file": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/src/FEMSolver.cpp",
+  "output": "CMakeFiles/2D_FEM_HeatSolver.dir/src/FEMSolver.cpp.obj"
+},
+{
+  "directory": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/2D_FEM_HeatSolver.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\2D_FEM_HeatSolver.dir\\src\\Mesh.cpp.obj -c \"C:\\Users\\shash\\faaltu\\VS code DSA\\2D_FEM_HeatSolver\\src\\Mesh.cpp\"",
+  "file": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/src/Mesh.cpp",
+  "output": "CMakeFiles/2D_FEM_HeatSolver.dir/src/Mesh.cpp.obj"
+},
+{
+  "directory": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/2D_FEM_HeatSolver.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\2D_FEM_HeatSolver.dir\\src\\SparseMatrixCSR.cpp.obj -c \"C:\\Users\\shash\\faaltu\\VS code DSA\\2D_FEM_HeatSolver\\src\\SparseMatrixCSR.cpp\"",
+  "file": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/src/SparseMatrixCSR.cpp",
+  "output": "CMakeFiles/2D_FEM_HeatSolver.dir/src/SparseMatrixCSR.cpp.obj"
+},
+{
+  "directory": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/2D_FEM_HeatSolver.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\2D_FEM_HeatSolver.dir\\src\\main.cpp.obj -c \"C:\\Users\\shash\\faaltu\\VS code DSA\\2D_FEM_HeatSolver\\src\\main.cpp\"",
+  "file": "C:/Users/shash/faaltu/VS code DSA/2D_FEM_HeatSolver/src/main.cpp",
+  "output": "CMakeFiles/2D_FEM_HeatSolver.dir/src/main.cpp.obj"
+}
+]
